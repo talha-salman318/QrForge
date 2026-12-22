@@ -21,3 +21,7 @@ QrForge provides an easy way to generate QR codes through a clean and accessible
 ---
 
 **Website:** https://qrforge318.netlify.app
+
+## Project Preview
+
+![QrForge Homepage](3.png)
